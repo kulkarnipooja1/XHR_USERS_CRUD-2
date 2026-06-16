@@ -1,0 +1,28 @@
+body{
+    background-color:#f4f6f9;
+}
+
+.card{  
+    border-radius:12px;
+}
+
+.card-header, .card-footer{
+    background-color : #343A40; 
+     color : white;
+}
+
+#userContainer .card{
+    transition:.3s;
+}
+
+#userContainer .card:hover{
+    transform:translateY(-5px);
+}
+
+.spinner{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
